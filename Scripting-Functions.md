@@ -30,7 +30,7 @@ vehicleId (id машины)
 
 ### Получение позиции персонажа
 ```lua
-float xyz = getPlayerPos(playerid)
+float x, float y, float z = getPlayerPos(playerid)
 ```
 playerid (id игрока)
 
