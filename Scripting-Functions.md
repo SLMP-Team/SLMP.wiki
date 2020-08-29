@@ -39,3 +39,21 @@ playerid (id игрока)
 setPlayerPos(playerid, posX, posY, posZ)
 ```
 playerid (id игрока), pos (позиция)
+
+### Установить внешность игрока
+```lua
+setPlayerSkin(playerid, skinid)
+```
+playerid (id игрока), skinid (id скина)
+
+### Получить внешность игрока
+```lua
+getPlayerSkin(playerid)
+```
+playerid (id игрока)
+
+### Исключить игрока с сервера
+```lua
+kickPlayer(playerid
+```
+playerid (id игрока)
