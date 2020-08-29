@@ -54,7 +54,7 @@ playerid (id игрока), skinid (id скина)
 
 ### Исключить игрока с сервера
 ```lua
-kickPlayer(playerid
+kickPlayer(playerid)
 ```
 playerid (id игрока)
 
