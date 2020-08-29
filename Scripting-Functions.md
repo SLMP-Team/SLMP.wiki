@@ -48,12 +48,18 @@ playerid (id игрока), skinid (id скина)
 
 ### Получить внешность игрока
 ```lua
-getPlayerSkin(playerid)
+int skinid = getPlayerSkin(playerid)
 ```
-playerid (id игрока)
+playerid (id игрока), skinid (id скина)
 
 ### Исключить игрока с сервера
 ```lua
 kickPlayer(playerid
 ```
 playerid (id игрока)
+
+### Проверка подключен ли игрок
+```lua
+bool result = isPlayerConnected(playerid)
+```
+result (true/false)
