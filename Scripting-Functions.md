@@ -63,3 +63,39 @@ playerid (id игрока)
 bool result = isPlayerConnected(playerid)
 ```
 result (true/false)
+
+### Получить PlayerID по IP и PORT
+```lua
+int playerid = getIDbyAddress(IP, PORT)
+```
+playerid (id игрока), IP (IP-адрес), PORT (PORT игрока)
+
+### Разрешить / запретить движение игроку
+```lua
+setPlayerControlable(playerid, bool canMove)
+```
+playerid (id игрока), canMove (true/false)
+
+### Установить виртуальный мир игрока
+```lua
+setPlayerVirtualWorld(playerid, world)
+```
+playerid (id игрока), world (мир)
+
+### Установить интерьер игрока
+```lua
+setPlayerInterior(playerid, interiorid)
+```
+playerid (id игрока), interiorid (интерьер)
+
+### Получить виртуальный мир игрока
+```lua
+int world = getPlayerVirtualWorld(playerid)
+```
+playerid (id игрока), world (мир)
+
+### Получить интерьер игрока
+```lua
+int interiorid = getPlayerInterior(playerid)
+```
+playerid (id игрока), interiorid (интерьер)
