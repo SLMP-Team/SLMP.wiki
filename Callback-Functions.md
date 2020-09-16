@@ -57,3 +57,20 @@ function onPlayerChat(playerid, text)
   return false
 end
 ```
+
+## OnPlayerChatCommand
+**Description:**<br>
+Called when a player sends a chat command.<br>
+**Parameters:**<br>
+`playerid` The ID of the player who sent message.<br>
+`command` The player's message text.<br>
+**Example Usage:**
+```lua
+function onPlayerChatCommand(playerid, command)
+  if command:find('help') then
+    Players:sendMessage(playerid, 'Hello world!', 0xFFFFFFFF)
+    return true
+  end
+  return false -- set TRUE to prevent "no command" message
+end
+```
